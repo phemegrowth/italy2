@@ -57,13 +57,13 @@
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
     els.forEach(function (el) { if (el.getBoundingClientRect().top < window.innerHeight) cb(el); else io.observe(el); });
   }
-  reveal(d.querySelectorAll('.r'), function (el) { el.classList.add('is-in'); });
+  reveal(d.querySelectorAll('.r, .rc'), function (el) { el.classList.add('is-in'); });
   reveal(d.querySelectorAll('.steps__line'), function (el) { el.classList.add('is-in'); });
 
   var pbar = d.querySelector('.pbar'), hero = d.querySelector('.hero'), contact = d.getElementById('contatti'), scenePinned = false;
   function bar() {
-    var past = hero.getBoundingClientRect().bottom < 0;
-    var cr = contact.getBoundingClientRect(), inContact = cr.top < window.innerHeight * 0.6 && cr.bottom > 0;
+    var past = hero ? hero.getBoundingClientRect().bottom < 0 : window.scrollY > 200, inContact = false;
+    if (contact) { var cr = contact.getBoundingClientRect(); inContact = cr.top < window.innerHeight * 0.6 && cr.bottom > 0; }
     pbar.classList.toggle('is-on', past && !scenePinned && !inContact);
   }
   window.addEventListener('scroll', bar, { passive: true });
@@ -90,6 +90,21 @@
       if (first) { e.preventDefault(); first.focus(); }
     });
   }
+  /* lavori: prima / durante / dopo filter */
+  var fb = d.querySelectorAll('.filter button');
+  fb.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter');
+      fb.forEach(function (x) { x.classList.toggle('is-on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      d.querySelectorAll('.shot').forEach(function (s) {
+        var off = f !== 'tutte' && s.getAttribute('data-f') !== f;
+        s.classList.toggle('is-off', off);
+        if (!off) { var im = s.querySelector('.rc'); if (im) im.classList.add('is-in'); }
+      });
+      if (window.ScrollTrigger) ScrollTrigger.refresh();
+    });
+  });
+
   d.querySelectorAll('[data-year]').forEach(function (y) { y.textContent = new Date().getFullYear(); });
 
   /* GSAP signature scene */
@@ -109,6 +124,7 @@
 
   function scene(small) {
     var sec = d.querySelector('[data-scene]');
+    if (!sec) return;
     var q = function (x) { return sec.querySelectorAll(x); };
     var steps = q('.scene__steps li'), cap = sec.querySelector('.scene__cap'), cur = -1;
     var names = []; steps.forEach(function (li) { names.push(li.querySelector('span').textContent); });

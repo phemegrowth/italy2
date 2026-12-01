@@ -16,20 +16,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles.css">
 </head>
-<body>
+<body class="p-index">
 <a class="skip" href="#main">Vai al contenuto</a>
 
 <header class="header" id="top">
   <div class="header__in">
-    <a class="brand" href="#top" aria-label="GA Costruzioni, torna su">
+    <a class="brand" href="./index.html" aria-label="GA Costruzioni, home">
       <span class="brand__ga" aria-hidden="true">GA</span>
       <span class="brand__txt"><b>Costruzioni</b><small>Modena</small></span>
     </a>
     <nav class="nav" aria-label="Sezioni">
-      <a href="#lavori">Lavori</a>
-      <a href="#porta">Dal cantiere alla consegna</a>
-      <a href="#foto">Foto</a>
-      <a href="#contatti">Contatti</a>
+      <a href="./servizi.html">Servizi</a>
+      <a href="./lavori.html">Lavori</a>
+      <a href="./come-lavoriamo.html">Come lavoriamo</a>
+      <a href="./contatti.html">Contatti</a>
     </nav>
     <div class="header__act">
       <span class="lang"><b>IT</b><span aria-disabled="true" title="Versione inglese in arrivo">EN</span></span>
@@ -41,10 +41,10 @@
 
 <div class="menu" id="menu" aria-hidden="true">
   <nav class="menu__nav" aria-label="Menu">
-    <a href="#lavori">Lavori</a>
-    <a href="#porta">Dal cantiere alla consegna</a>
-    <a href="#foto">Foto</a>
-    <a href="#contatti">Contatti</a>
+    <a href="./servizi.html">Servizi</a>
+    <a href="./lavori.html">Lavori</a>
+    <a href="./come-lavoriamo.html">Come lavoriamo</a>
+    <a href="./contatti.html">Contatti</a>
   </nav>
   <div class="menu__foot">
     <a class="btn btn--green" href="tel:+393477310332">Chiama 347 731 0332</a>
@@ -101,18 +101,19 @@
     <div class="tiles">
       <article class="tile tile--big r">
         <img src="./assets/img/camera.jpg" width="1400" height="934" alt="Camera da letto ristrutturata con armadio a muro bianco" loading="lazy">
-        <div class="tile__txt"><span>01</span><h3>Ristrutturazioni complete</h3><p>Appartamenti e case rifatti da capo: demolizioni, impianti, muri, pavimenti, finiture.</p></div>
+        <div class="tile__txt"><span>01</span><h3><a href="./servizi.html#s1">Ristrutturazioni complete</a></h3><p>Appartamenti e case rifatti da capo: demolizioni, impianti, muri, pavimenti, finiture.</p></div>
       </article>
       <article class="tile r">
-        <div class="tile__txt"><span>02</span><h3>Singole stanze</h3><p>Una cucina, un bagno, una camera: lavori più piccoli, fatti con la stessa cura.</p></div>
+        <div class="tile__txt"><span>02</span><h3><a href="./servizi.html#s2">Singole stanze</a></h3><p>Una cucina, un bagno, una camera: lavori più piccoli, fatti con la stessa cura.</p></div>
       </article>
       <article class="tile r">
-        <div class="tile__txt"><span>03</span><h3>Finiture e arredi fissi</h3><p>Rasature, pitture, pavimenti e la posa degli arredi a muro.</p></div>
+        <div class="tile__txt"><span>03</span><h3><a href="./servizi.html#s3">Finiture e arredi fissi</a></h3><p>Rasature, pitture, pavimenti e la posa degli arredi a muro.</p></div>
       </article>
       <article class="tile tile--pic r">
         <img src="./assets/img/cucina.jpg" width="1400" height="934" alt="Cucina bianca moderna in un appartamento ristrutturato" loading="lazy">
       </article>
     </div>
+    <p class="more r"><a class="btn btn--line" href="./servizi.html">Tutti i servizi <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></p>
   </div>
 </section>
 
@@ -146,6 +147,7 @@
       <p class="label r">Foto</p>
       <h2 id="g-h" class="h2 r">Qui, i vostri lavori.</h2>
       <p class="lead r">Foto illustrative. Prima, durante e dopo: con le immagini dei vostri cantieri a Modena questa parete diventa il vostro biglietto da visita.</p>
+      <p class="r"><a class="btn btn--line" href="./lavori.html">Guarda i lavori <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></p>
     </div>
     <figure class="g g1 r"><img src="./assets/img/cantiere.jpg" width="1000" height="1498" alt="Appartamento durante i lavori, con le porte aperte" loading="lazy"><figcaption>Durante</figcaption></figure>
     <figure class="g g2 r"><img src="./assets/img/rasatura.jpg" width="1000" height="1498" alt="Muratore che rasa una parete in una stanza vuota" loading="lazy"><figcaption>Rasature</figcaption></figure>
@@ -162,38 +164,20 @@
       <div class="how__it r"><span class="how__n">2</span><h3>Prima vediamo la casa</h3><p>Un sopralluogo a Modena per capire il lavoro, poi il preventivo.</p></div>
       <div class="how__it r"><span class="how__n">3</span><h3>Poi lavoriamo</h3><p>Dal cantiere alla consegna della casa finita.</p></div>
     </div>
+    <p class="more r"><a class="btn btn--line" href="./come-lavoriamo.html">Come lavoriamo, passo per passo <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></p>
   </div>
 </section>
 
-<section class="contact" id="contatti" aria-labelledby="c-h">
-  <div class="wrap contact__grid">
-    <div class="contact__info">
-      <p class="label r">Contatti</p>
-      <h2 id="c-h" class="h2 r">Raccontateci la casa.</h2>
-      <a class="contact__tel r" href="tel:+393477310332">347 731 0332</a>
-      <div class="contact__btns r">
-        <a class="btn btn--green" href="tel:+393477310332">Chiama</a>
-        <a class="btn btn--line" href="https://wa.me/393477310332">Scrivete su WhatsApp</a>
-      </div>
-      <a class="map r" href="https://www.google.com/maps/search/?api=1&amp;query=GA%20Costruzioni%20Srl%2C%20Via%20Vincenzo%20Borelli%2064%2C%2041121%20Modena" rel="noopener">
-        <span class="map__grid" aria-hidden="true"><i></i></span>
-        <span class="map__txt"><b>Via Vincenzo Borelli 64</b><span>41121 Modena</span><small>Apri in Google Maps</small></span>
-      </a>
+<section class="cta" aria-labelledby="cta-h">
+  <div class="wrap cta__in">
+    <div>
+      <p class="label label--light r">Parliamone</p>
+      <h2 id="cta-h" class="h2 h2--light r">Avete una casa da rifare?</h2>
     </div>
-    <form class="form r" name="enquiry-ga-costruzioni" method="POST" action="./thanks.html" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-      <input type="hidden" name="form-name" value="enquiry-ga-costruzioni">
-      <p class="hp"><label>Non compilare <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-      <div class="field"><label for="f-name">Nome e cognome</label><input id="f-name" name="name" type="text" autocomplete="name" required><span class="err" aria-live="polite"></span></div>
-      <div class="row">
-        <div class="field"><label for="f-phone">Telefono</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" aria-live="polite"></span></div>
-        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"><span class="err" aria-live="polite"></span></div>
-      </div>
-      <div class="field"><label for="f-type">Cosa c'è da rifare</label>
-        <select id="f-type" name="lavoro"><option>Tutta la casa</option><option>Cucina</option><option>Bagno</option><option>Una o più stanze</option><option>Altro</option></select><span class="err"></span></div>
-      <div class="field"><label for="f-msg">Due righe sul lavoro</label><textarea id="f-msg" name="message" rows="4" required></textarea><span class="err" aria-live="polite"></span></div>
-      <button class="btn btn--green btn--full" type="submit">Invia la richiesta</button>
-      <p class="form__note">Vi richiamiamo noi. I dati servono solo a rispondervi.</p>
-    </form>
+    <div class="cta__act r">
+      <a class="cta__tel" href="tel:+393477310332"><small>Telefono e WhatsApp</small><b>347 731 0332</b></a>
+      <a class="btn btn--green" href="./contatti.html">Chiedete un sopralluogo</a>
+    </div>
   </div>
 </section>
 
@@ -208,6 +192,10 @@
     <div class="footer__links">
       <a href="tel:+393477310332">347 731 0332</a>
       <a href="https://wa.me/393477310332">WhatsApp</a>
+      <a href="./servizi.html">Servizi</a>
+      <a href="./lavori.html">Lavori</a>
+      <a href="./come-lavoriamo.html">Come lavoriamo</a>
+      <a href="./contatti.html">Contatti</a>
       <a href="#">Privacy</a>
       <a href="#">Cookie</a>
     </div>
